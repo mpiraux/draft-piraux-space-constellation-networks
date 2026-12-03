@@ -97,7 +97,7 @@ Satellite constellations have evolved from non-terrestrial access networks towar
 
 This has been made possible by recent advances in free-space optical communications, enabling high-speed inter-satellite links, and by the development of regenerative payloads, which decode and process the RF signals from users onboard to deliver satellite services through the constellation.
 
-Despite the significant press dedicated to large commercial constellations following a vertical integration strategy, satellite constellations are the result of a large ecosystem of entities, building different components and services that co-operate within a constellation.
+Despite the significant press dedicated to large commercial constellations built by vertically-integrated companies, satellite constellations are the result of a large ecosystem of entities, building different components and services that co-operate within a constellation.
 This cooperation benefits from common standards, in which the IETF has a role to play.
 
 Satellite constellations have unique characteristics and their detailed description is outside of the scope of this document. Instead, this document leverages {{I-D.piraux-space-constellation-code}}, which describes their physical structure, to consider their network layer.
@@ -130,17 +130,17 @@ The rest of this document is structured as follows.
 # Constellation Networks
 
 A constellation network spans three networks as illustrated by {{fig-constellation-network}}.
-First, an Access Network enables User Equipment (UE) to connect to the constellation.
-This is realised by the establishment of a Service Link between a satellite and UE to exchange traffic.
-Then, the UE traffic is forwarded over a Space Network consisting of the different interconnected satellites.
-Finally, the UE traffic is sent back to ground via the Feeder Link, which connects a satellite to a ground station.
+First, an Access Network enables a User Terminal (UT) to connect to the constellation.
+This is realised by the establishment of a Service Link between a satellite and UT to exchange traffic.
+Then, the UT traffic is forwarded over a Space Network consisting of the different interconnected satellites.
+Finally, the UT traffic is sent back to the Ground Network via the Feeder Link, which connects a satellite to a ground station.
 A ground station is usually colocated with the infrastructure required to deliver the service.
 In the case of Internet broadband access, this can be a Point-of-Presence (PoP) connecting to the Internet.
 
 ~~~~
  Access Network |         Space Network        |    Ground Network
                 |                              |
-  UE <------ Service ---> *---*---*---* <--- Feeder --> Ground --- PoP
+  UT <------ Service ---> *---*---*---* <--- Feeder --> Ground --- PoP
               Link        :   :   :   :       Link      Station
                 |         *---*---*---*        |
                 |                              |
@@ -294,7 +294,7 @@ OAM:
 Management:
 : Routers are configured and monitored using YANG {{RFC7950}} data models, through NETCONF {{RFC6241}} or RESTCONF {{RFC8040}}, with telemetry streamed using YANG-Push {{RFC8641}}.
 
-Adopting these tools allows operators to reuse their workforce, operational practices and management systems.
+Adopting these tools allows operators to leverage their existing workforce, operational practices and management systems.
 It allows constellation networks to build on equipment and software from the terrestrial market, and adapt them to the space environment, rather than requiring specific implementations.
 It also enables end-to-end services spanning terrestrial and constellation networks.
 
@@ -332,4 +332,4 @@ This document has no IANA actions.
 # Acknowledgments
 {:numbered="false"}
 
-We thank Thomas Wirtgen and Louis Navarre for their comments on the first version of this document.
+We thank Thomas Wirtgen, Louis Navarre and Pierre Vanliefland for their comments on the first version of this document.
