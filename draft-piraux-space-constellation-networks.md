@@ -77,6 +77,7 @@ informative:
   RFC9341:
   RFC9350:
   RFC9657:
+  RFC9717:
   RFC9889:
 
 ...
@@ -301,7 +302,7 @@ It also enables end-to-end services spanning terrestrial and constellation netwo
 # Related Work
 
 There are several efforts within the IETF to address problems related to communications in space.
-This section further describes how this document complements and relates to other Working Groups.
+This section further describes how this document complements and relates to other Working Groups and documents.
 
 The DTN WG considers environments with long delays and/or intermittent connectivity.
 Although the per-hop latency in satellite constellations is driven by distance, which usually increases with altitude, the delay from ingress to egress of a satellite constellation is usually within the same order of magnitude as on Earth.
@@ -314,6 +315,13 @@ Scheduled information as defined by TVR could serve as an input to realise this 
 
 The TIPTOP WG focuses on documenting recommendations for the use of IP in deep space, in order to establish end-to-end IP communications to Earth.
 While {{Section 5.2 of I-D.ietf-tiptop-ip-architecture}} provides some guidance on routing in deep space networks, the WG only considers environments with long delays and/or intermittent connectivity. Its charter excludes IP networking on LEO, MEO and GEO constellations, which this document addresses.
+
+{{RFC9717}} proposes a routing architecture for satellite constellations based on IS-IS and Segment Routing, dividing the constellation into areas for scaling purposes.
+It shares the direction of this document by relying on existing IETF protocols, and its combination of a distributed IGP with path computation aligns with {{hybrid-control}}.
+It differs in how users attach to the constellation: User Terminals are assumed to associate directly with satellites and obtain addresses from a local ground station.
+Reachability towards UT and ground stations then relies on label stacks imposed at the edge.
+This document makes no such assumptions, as User Terminal attach to the Access Network whose technology defines how it is addressed.
+For instance, in 5G NTN, UT traffic is tunnelled to the Ground Network and is not visible to the Space Network.
 
 # Security Considerations
 
