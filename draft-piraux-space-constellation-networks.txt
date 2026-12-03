@@ -84,11 +84,12 @@ Table of Contents
      4.3.  Constellation Networks reuse the tools of terrestrial IP
            networks
    5.  Related Work
-   6.  Security Considerations
-   7.  IANA Considerations
-   8.  References
-     8.1.  Normative References
-     8.2.  Informative References
+   6.  Open Questions
+   7.  Security Considerations
+   8.  IANA Considerations
+   9.  References
+     9.1.  Normative References
+     9.2.  Informative References
    Acknowledgments
    Author's Address
 
@@ -145,9 +146,10 @@ Table of Contents
    of a satellite and briefly describes their use cases.  Section 4
    proposes three key principles for architectures of Constellation
    Networks.  Section 5 positions this document with respect to other
-   works within the IETF and IRTF.  Section 6 discusses the security
+   works within the IETF and IRTF.  Section 7 discusses the security
    considerations that follow from the principles described in this
-   document.
+   document.  Section 6 concludes this document with open questions and
+   possible next steps within the SPACE RG.
 
 2.  Conventions and Definitions
 
@@ -428,7 +430,45 @@ Link      | |  units  |    |           |    +--------+ |    Link
    tunnelled to the Ground Network and is not visible to the Space
    Network.
 
-6.  Security Considerations
+6.  Open Questions
+
+   The principles of this document leave several questions open which
+   the SPACE RG should investigate.  The working hypothesis of this
+   document is that existing IETF protocols, possibly with existing or
+   ongoing extensions, can answer them.  Evaluating this hypothesis
+   requires experiments on representative constellations that the SPACE
+   RG should provide, which could be formulated using
+   [I-D.piraux-space-constellation-code].  The following questions can
+   serve as a basis to conduct such investigations.
+
+   Topology changes:  How do distributed protocols behave when links
+      fail to establish or close earlier than predicted, and how can
+      transient loops be avoided during both planned and unplanned
+      changes?
+
+   Routing at scale:  At which scale do link-state protocols require
+      hierarchy in the Space Network, and how does the reduced topology
+      view of a hierarchical design affect the quality of the paths
+      selected?
+
+   Predicted information:  How much can predicted link availability
+      improve convergence or path selection over a reactive baseline,
+      and how does this benefit depend on the accuracy of the
+      predictions?
+
+   Ground Network attachment:  How should the Ground Network attach to
+      the Space Network, for instance as part of a common routing domain
+      or by exchanging routes across an administrative boundary?
+
+   Egress selection:  How can the Space Network select the Feeder Links
+      through which traffic leaves it, given their capacity and other
+      possible constraints on where traffic is delivered to the ground?
+
+   Answers to these questions may lead to further documents, for
+   instance on the applicability of specific protocols to constellation
+   networks.
+
+7.  Security Considerations
 
    Each of the IETF protocols referenced in this document comes with
    security considerations that remain relevant in the context of
@@ -440,13 +480,13 @@ Link      | |  units  |    |           |    +--------+ |    Link
    apply regardless of the network architecture adopted and are left for
    a separate document.
 
-7.  IANA Considerations
+8.  IANA Considerations
 
    This document has no IANA actions.
 
-8.  References
+9.  References
 
-8.1.  Normative References
+9.1.  Normative References
 
    [BCP220]   Best Current Practice 220,
               <https://www.rfc-editor.org/info/bcp220>.
@@ -501,7 +541,7 @@ Link      | |  units  |    |           |    +--------+ |    Link
               Technologies", RFC 9543, DOI 10.17487/RFC9543, March 2024,
               <https://www.rfc-editor.org/rfc/rfc9543>.
 
-8.2.  Informative References
+9.2.  Informative References
 
    [DVB-C107] DVB Project, "Commercial Requirements for the use of DVB-
               RCS2 in Geostationary and Non-Geostationary Systems", DVB

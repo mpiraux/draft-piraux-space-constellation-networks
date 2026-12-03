@@ -1176,27 +1176,30 @@ However, how their traffic should be forwarded through space is still an open qu
             <p id="section-toc.1-1.5.1"><a href="#section-5" class="auto internal xref">5</a>.  <a href="#name-related-work" class="internal xref">Related Work</a></p>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.6">
-            <p id="section-toc.1-1.6.1"><a href="#section-6" class="auto internal xref">6</a>.  <a href="#name-security-considerations" class="internal xref">Security Considerations</a></p>
+            <p id="section-toc.1-1.6.1"><a href="#section-6" class="auto internal xref">6</a>.  <a href="#name-open-questions" class="internal xref">Open Questions</a></p>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.7">
-            <p id="section-toc.1-1.7.1"><a href="#section-7" class="auto internal xref">7</a>.  <a href="#name-iana-considerations" class="internal xref">IANA Considerations</a></p>
+            <p id="section-toc.1-1.7.1"><a href="#section-7" class="auto internal xref">7</a>.  <a href="#name-security-considerations" class="internal xref">Security Considerations</a></p>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.8">
-            <p id="section-toc.1-1.8.1"><a href="#section-8" class="auto internal xref">8</a>.  <a href="#name-references" class="internal xref">References</a></p>
-<ul class="compact toc ulBare ulEmpty">
-<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.8.2.1">
-                <p id="section-toc.1-1.8.2.1.1"><a href="#section-8.1" class="auto internal xref">8.1</a>.  <a href="#name-normative-references" class="internal xref">Normative References</a></p>
+            <p id="section-toc.1-1.8.1"><a href="#section-8" class="auto internal xref">8</a>.  <a href="#name-iana-considerations" class="internal xref">IANA Considerations</a></p>
 </li>
-              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.8.2.2">
-                <p id="section-toc.1-1.8.2.2.1"><a href="#section-8.2" class="auto internal xref">8.2</a>.  <a href="#name-informative-references" class="internal xref">Informative References</a></p>
+          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.9">
+            <p id="section-toc.1-1.9.1"><a href="#section-9" class="auto internal xref">9</a>.  <a href="#name-references" class="internal xref">References</a></p>
+<ul class="compact toc ulBare ulEmpty">
+<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.9.2.1">
+                <p id="section-toc.1-1.9.2.1.1"><a href="#section-9.1" class="auto internal xref">9.1</a>.  <a href="#name-normative-references" class="internal xref">Normative References</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.9.2.2">
+                <p id="section-toc.1-1.9.2.2.1"><a href="#section-9.2" class="auto internal xref">9.2</a>.  <a href="#name-informative-references" class="internal xref">Informative References</a></p>
 </li>
             </ul>
 </li>
-          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.9">
-            <p id="section-toc.1-1.9.1"><a href="#appendix-A" class="auto internal xref"></a><a href="#name-acknowledgments" class="internal xref">Acknowledgments</a></p>
-</li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.10">
-            <p id="section-toc.1-1.10.1"><a href="#appendix-B" class="auto internal xref"></a><a href="#name-authors-address" class="internal xref">Author's Address</a></p>
+            <p id="section-toc.1-1.10.1"><a href="#appendix-A" class="auto internal xref"></a><a href="#name-acknowledgments" class="internal xref">Acknowledgments</a></p>
+</li>
+          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.11">
+            <p id="section-toc.1-1.11.1"><a href="#appendix-B" class="auto internal xref"></a><a href="#name-authors-address" class="internal xref">Author's Address</a></p>
 </li>
         </ul>
 </nav>
@@ -1228,7 +1231,8 @@ This document fills this gap by only considering the networks formed by such con
 <a href="#constellation-networks" class="auto internal xref">Section 3</a> introduces Constellation Networks, gives an overview of the insides of a satellite and briefly describes their use cases.
 <a href="#architectural-principles" class="auto internal xref">Section 4</a> proposes three key principles for architectures of Constellation Networks.
 <a href="#related-work" class="auto internal xref">Section 5</a> positions this document with respect to other works within the IETF and IRTF.
-<a href="#security-considerations" class="auto internal xref">Section 6</a> discusses the security considerations that follow from the principles described in this document.<a href="#section-1-8" class="pilcrow">¶</a></p>
+<a href="#security-considerations" class="auto internal xref">Section 7</a> discusses the security considerations that follow from the principles described in this document.
+<a href="#open-questions" class="auto internal xref">Section 6</a> concludes this document with open questions and possible next steps within the SPACE RG.<a href="#section-1-8" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="conventions-and-definitions">
@@ -1485,33 +1489,72 @@ This document makes no such assumptions, as User Terminal attach to the Access N
 For instance, in 5G NTN, UT traffic is tunnelled to the Ground Network and is not visible to the Space Network.<a href="#section-5-5" class="pilcrow">¶</a></p>
 </section>
 </div>
-<div id="security-considerations">
+<div id="open-questions">
 <section id="section-6">
-      <h2 id="name-security-considerations">
-<a href="#section-6" class="section-number selfRef">6. </a><a href="#name-security-considerations" class="section-name selfRef">Security Considerations</a>
+      <h2 id="name-open-questions">
+<a href="#section-6" class="section-number selfRef">6. </a><a href="#name-open-questions" class="section-name selfRef">Open Questions</a>
       </h2>
-<p id="section-6-1">Each of the IETF protocols referenced in this document comes with security considerations that remain relevant in the context of constellation networks.
-Known countermeasures are still expected to be applicable in this case.<a href="#section-6-1" class="pilcrow">¶</a></p>
-<p id="section-6-2">Security considerations specific to satellite constellations, for instance related to the lifecycle of physically inaccessible nodes, apply regardless of the network architecture adopted and are left for a separate document.<a href="#section-6-2" class="pilcrow">¶</a></p>
+<p id="section-6-1">The principles of this document leave several questions open which the SPACE RG should investigate.
+The working hypothesis of this document is that existing IETF protocols, possibly with existing or ongoing extensions, can answer them.
+Evaluating this hypothesis requires experiments on representative constellations that the SPACE RG should provide, which could be formulated using <span>[<a href="#I-D.piraux-space-constellation-code" class="cite xref">I-D.piraux-space-constellation-code</a>]</span>.
+The following questions can serve as a basis to conduct such investigations.<a href="#section-6-1" class="pilcrow">¶</a></p>
+<span class="break"></span><dl class="dlParallel" id="section-6-2">
+        <dt id="section-6-2.1">Topology changes:</dt>
+        <dd style="margin-left: 1.5em" id="section-6-2.2">
+          <p id="section-6-2.2.1">How do distributed protocols behave when links fail to establish or close earlier than predicted, and how can transient loops be avoided during both planned and unplanned changes?<a href="#section-6-2.2.1" class="pilcrow">¶</a></p>
+</dd>
+        <dd class="break"></dd>
+<dt id="section-6-2.3">Routing at scale:</dt>
+        <dd style="margin-left: 1.5em" id="section-6-2.4">
+          <p id="section-6-2.4.1">At which scale do link-state protocols require hierarchy in the Space Network, and how does the reduced topology view of a hierarchical design affect the quality of the paths selected?<a href="#section-6-2.4.1" class="pilcrow">¶</a></p>
+</dd>
+        <dd class="break"></dd>
+<dt id="section-6-2.5">Predicted information:</dt>
+        <dd style="margin-left: 1.5em" id="section-6-2.6">
+          <p id="section-6-2.6.1">How much can predicted link availability improve convergence or path selection over a reactive baseline, and how does this benefit depend on the accuracy of the predictions?<a href="#section-6-2.6.1" class="pilcrow">¶</a></p>
+</dd>
+        <dd class="break"></dd>
+<dt id="section-6-2.7">Ground Network attachment:</dt>
+        <dd style="margin-left: 1.5em" id="section-6-2.8">
+          <p id="section-6-2.8.1">How should the Ground Network attach to the Space Network, for instance as part of a common routing domain or by exchanging routes across an administrative boundary?<a href="#section-6-2.8.1" class="pilcrow">¶</a></p>
+</dd>
+        <dd class="break"></dd>
+<dt id="section-6-2.9">Egress selection:</dt>
+        <dd style="margin-left: 1.5em" id="section-6-2.10">
+          <p id="section-6-2.10.1">How can the Space Network select the Feeder Links through which traffic leaves it, given their capacity and other possible constraints on where traffic is delivered to the ground?<a href="#section-6-2.10.1" class="pilcrow">¶</a></p>
+</dd>
+      <dd class="break"></dd>
+</dl>
+<p id="section-6-3">Answers to these questions may lead to further documents, for instance on the applicability of specific protocols to constellation networks.<a href="#section-6-3" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="security-considerations">
+<section id="section-7">
+      <h2 id="name-security-considerations">
+<a href="#section-7" class="section-number selfRef">7. </a><a href="#name-security-considerations" class="section-name selfRef">Security Considerations</a>
+      </h2>
+<p id="section-7-1">Each of the IETF protocols referenced in this document comes with security considerations that remain relevant in the context of constellation networks.
+Known countermeasures are still expected to be applicable in this case.<a href="#section-7-1" class="pilcrow">¶</a></p>
+<p id="section-7-2">Security considerations specific to satellite constellations, for instance related to the lifecycle of physically inaccessible nodes, apply regardless of the network architecture adopted and are left for a separate document.<a href="#section-7-2" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="iana">
-<section id="section-7">
+<section id="section-8">
       <h2 id="name-iana-considerations">
-<a href="#section-7" class="section-number selfRef">7. </a><a href="#name-iana-considerations" class="section-name selfRef">IANA Considerations</a>
+<a href="#section-8" class="section-number selfRef">8. </a><a href="#name-iana-considerations" class="section-name selfRef">IANA Considerations</a>
       </h2>
-<p id="section-7-1">This document has no IANA actions.<a href="#section-7-1" class="pilcrow">¶</a></p>
+<p id="section-8-1">This document has no IANA actions.<a href="#section-8-1" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="sec-combined-references">
-<section id="section-8">
+<section id="section-9">
       <h2 id="name-references">
-<a href="#section-8" class="section-number selfRef">8. </a><a href="#name-references" class="section-name selfRef">References</a>
+<a href="#section-9" class="section-number selfRef">9. </a><a href="#name-references" class="section-name selfRef">References</a>
       </h2>
 <div id="sec-normative-references">
-<section id="section-8.1">
+<section id="section-9.1">
         <h3 id="name-normative-references">
-<a href="#section-8.1" class="section-number selfRef">8.1. </a><a href="#name-normative-references" class="section-name selfRef">Normative References</a>
+<a href="#section-9.1" class="section-number selfRef">9.1. </a><a href="#name-normative-references" class="section-name selfRef">Normative References</a>
         </h3>
 <dl class="references">
 <dt id="BCP220">[BCP220]</dt>
@@ -1562,9 +1605,9 @@ Known countermeasures are still expected to be applicable in this case.<a href="
 </section>
 </div>
 <div id="sec-informative-references">
-<section id="section-8.2">
+<section id="section-9.2">
         <h3 id="name-informative-references">
-<a href="#section-8.2" class="section-number selfRef">8.2. </a><a href="#name-informative-references" class="section-name selfRef">Informative References</a>
+<a href="#section-9.2" class="section-number selfRef">9.2. </a><a href="#name-informative-references" class="section-name selfRef">Informative References</a>
         </h3>
 <dl class="references">
 <dt id="DVB-C107">[DVB-C107]</dt>
