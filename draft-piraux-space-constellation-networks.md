@@ -123,6 +123,7 @@ The rest of this document is structured as follows.
 {{architectural-principles}} proposes three key principles for architectures of Constellation Networks.
 {{related-work}} positions this document with respect to other works within the IETF and IRTF.
 {{security-considerations}} discusses the security considerations that follow from the principles described in this document.
+{{open-questions}} concludes this document with open questions and possible next steps within the SPACE RG.
 
 # Conventions and Definitions
 
@@ -322,6 +323,30 @@ It differs in how users attach to the constellation: User Terminals are assumed 
 Reachability towards UT and ground stations then relies on label stacks imposed at the edge.
 This document makes no such assumptions, as User Terminal attach to the Access Network whose technology defines how it is addressed.
 For instance, in 5G NTN, UT traffic is tunnelled to the Ground Network and is not visible to the Space Network.
+
+# Open Questions
+
+The principles of this document leave several questions open which the SPACE RG should investigate.
+The working hypothesis of this document is that existing IETF protocols, possibly with existing or ongoing extensions, can answer them.
+Evaluating this hypothesis requires experiments on representative constellations that the SPACE RG should provide, which could be formulated using {{I-D.piraux-space-constellation-code}}.
+The following questions can serve as a basis to conduct such investigations.
+
+Topology changes:
+: How do distributed protocols behave when links fail to establish or close earlier than predicted, and how can transient loops be avoided during both planned and unplanned changes?
+
+Routing at scale:
+: At which scale do link-state protocols require hierarchy in the Space Network, and how does the reduced topology view of a hierarchical design affect the quality of the paths selected?
+
+Predicted information:
+: How much can predicted link availability improve convergence or path selection over a reactive baseline, and how does this benefit depend on the accuracy of the predictions?
+
+Ground Network attachment:
+: How should the Ground Network attach to the Space Network, for instance as part of a common routing domain or by exchanging routes across an administrative boundary?
+
+Egress selection:
+: How can the Space Network select the Feeder Links through which traffic leaves it, given their capacity and other possible constraints on where traffic is delivered to the ground?
+
+Answers to these questions may lead to further documents, for instance on the applicability of specific protocols to constellation networks.
 
 # Security Considerations
 
